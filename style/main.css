@@ -2,7 +2,7 @@
 html, body {
   margin: 0;
   padding: 0;
-  background: #faf8ef;
+  background: #d6ecff;
   color: #776e65;
   font-family: "Clear Sans", "Helvetica Neue", Arial, sans-serif;
   font-size: 18px; }
@@ -18,6 +18,7 @@ body {
 h1.title {
   font-size: 80px;
   font-weight: bold;
+  color: #0b2a5b;
   margin: 0;
   display: block;
   float: left; }
@@ -519,7 +520,7 @@ hr {
 
 .restart-button {
   display: inline-block;
-  background: #8f7a66;
+  background: #2e7d32;
   border-radius: 3px;
   padding: 0 20px;
   text-decoration: none;
