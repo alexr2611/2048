@@ -463,6 +463,7 @@ hr {
 
 .restart-button {
   @include button;
+  background: #2e7d32;
   display: block;
   text-align: center;
   float: right;
